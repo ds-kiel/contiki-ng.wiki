@@ -1,3 +1,5 @@
+(modification of https://github.com/contiki-ng/contiki-ng/wiki/Docker for this repository)
+
 We provide multiple Docker images for Contiki-NG hosted on DockerHub, as [`contiker/contiki-ng`](https://hub.docker.com/r/contiker/contiki-ng).
 
 The `Dockerfile` can be found in the Contiki-NG repository under `tools/docker`.
